@@ -250,7 +250,7 @@
 ## 支持作者
 如果觉得插件很赞，为你节约了不少时间，那么就请作者喝杯咖啡吧~☕☕☕
 
-| ![微信](./doc/jpg/wechat.png) | ![支付宝](./doc/jpg/alipay.jpg) |
+| ![微信](https://github.com/starcwang/easy_javadoc/raw/master/doc/jpg/alipay.jpg) | ![支付宝](https://github.com/starcwang/easy_javadoc/raw/master/doc/jpg/alipay.jpg) |
 |-----------------------------|------------------------------|
 
 
