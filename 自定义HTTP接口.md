@@ -4,7 +4,7 @@
 
 ## 如何启用
 在设置页面中，翻译方式选择*自定义HTTP接口*，HTTP地址填写自定义地址，如下图：
-![custom-config.png](jpg/custom-config.png)
+![custom-config.png](https://github.com/starcwang/easy_javadoc/raw/master/doc/jpg/custom-config.png)
 
 ## 请求参数
 - 请求方式：GET
