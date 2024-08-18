@@ -4,7 +4,7 @@
 
 ## 如何启用
 在设置页面中，翻译方式选择*自定义HTTP接口*，HTTP地址填写自定义地址，如下图：
-![custom-config.png](https://github.com/starcwang/easy_javadoc/raw/master/doc/jpg/custom-config.png)
+![custom-config.png](jpg/custom-config.png)
 
 ## 请求参数
 - 请求方式：GET
@@ -29,3 +29,8 @@
 ```
 - code：0表示成功，其他表示失败
 - 如果请求失败或者返回code非0，则会报错打印日志，不会翻译
+
+## 配置样例
+- http://localhost:8080/translate?query={query}&from={from}&to={to}
+- http://custom.com/t?q={query}&f={from}&t={to}&s=idea
+- https://192.168.10.33:8080/translate?text={query}&f={from}&t={to}
